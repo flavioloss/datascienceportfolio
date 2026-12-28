@@ -19,7 +19,8 @@ This is a static site. Open `index.html` in a browser or serve the repository di
 index.html                  Portfolio landing page
 projects/ask-collage.html   Ask Collage case study
 projects/invest-ai.html     Invest-AI case study
-css/styles.css              Site and case study styles
+css/styles.css              Original portfolio styles
+css/case-study.css          Simple case study page styles
 images/                     Portfolio and project imagery
 ```
 
