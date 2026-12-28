@@ -1,297 +1,66 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Data Science Portfolio</title>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8edf2">
+  <meta name="description" content="Flavio Loss is a machine learning engineer building responsible AI applications and data products.">
+  <title>Flavio Loss — Machine Learning Engineer</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Flavio Loss home">FL<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Selected work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-link" href="https://www.linkedin.com/in/flavio-loss-b398a5181/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+  </header>
 
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Flavio Loss</h1>
-            <h2>Machine Learning Engineer</h2>
-            <a href="images/FlavioLossCV.pdf" class="btn-rounded-white">Download Resume</a>
-        </div>
-        <!-- End #lead-content -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Machine learning engineer · Brazil</p>
+        <h1>Building<br>responsible<br><em>AI applications.</em></h1>
+        <p class="hero-summary">I turn research, data and language models into useful products—designed for clear answers, dependable decisions and real people.</p>
+        <a class="text-link" href="#work">Explore selected work <span>↓</span></a>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Softly blurred close-up of a laptop, cropped as an abstract portrait-like visual">
+        <div class="hero-image"></div>
+        <div class="hero-note"><span>01 / 02</span><span>Applied AI<br>with purpose</span></div>
+        <div class="hero-ring"></div>
+      </div>
+      <div class="hero-footer"><span>VITÓRIA, BRAZIL</span><span>RESEARCH → PRODUCT</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-        <div id="lead-overlay"></div>
+    <section class="intro" id="about">
+      <p class="eyebrow">A little about me</p>
+      <div><h2>Curious by nature.<br><span>Careful by design.</span></h2>
+        <p>I’m Flavio, a machine learning engineer working across LLM applications, retrieval, quantitative analysis and data products. I enjoy making complex systems feel simple to use—and building them with thoughtful evaluation, reliable data and clear sources.</p>
+      </div>
+      <div class="intro-meta"><span>Currently</span><strong>Data Scientist<br>Collage Group</strong><span>Based in</span><strong>Vitória, ES<br>Brazil</strong></div>
+    </section>
 
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
+    <section class="work" id="work">
+      <div class="section-heading"><div><p class="eyebrow">Selected case studies</p><h2>Work that makes<br>knowledge actionable.</h2></div><span class="section-count">01 — 02</span></div>
+      <article class="project-card collage-card">
+        <a class="project-art collage-art" href="projects/ask-collage.html" aria-label="Read the Ask Collage case study"><span class="art-kicker">CULTURAL INTELLIGENCE</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center">ask<span>·</span><br>collage</div><div class="art-caption">Research<br>meets context</div><span class="art-arrow">↗</span></a>
+        <div class="project-copy"><div class="project-meta"><span>01 / PRODUCT AI</span><span>COLLAGE GROUP</span></div><h3>Ask Collage</h3><p>A cultural strategy agent that brings research synthesis and quantitative analysis into one conversation—helping clients move from a question to an evidence-backed answer.</p><a class="text-link" href="projects/ask-collage.html">Read case study <span>↗</span></a></div>
+      </article>
+      <article class="project-card invest-card">
+        <a class="project-art invest-art" href="projects/invest-ai.html" aria-label="Read the Invest-AI case study"><img src="images/invest-ai-logo.svg" alt="Invest AI logo"><div class="invest-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="art-arrow">↗</span></a>
+        <div class="project-copy"><div class="project-meta"><span>02 / DATA PRODUCT</span><span>PERSONAL PROJECT</span></div><h3>Invest-AI</h3><p>A flexible investment analysis platform for modeling assets, user portfolios and allocation targets across multiple investment categories.</p><a class="text-link" href="projects/invest-ai.html">Read case study <span>↗</span></a></div>
+      </article>
+    </section>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        Hi! I'm a Machine Learning Engineer with a specialization in Language Models and NLP algortihms. I have a passion for innovative AI tech, and consider myself a curious and enthusiastic engineer.
-			My carrer goal is to build and deploy state-of-the-art deep learning models that generate value for companies worldwide. 
-			As an AI developer, I also have a responsibility to build safe applications. I believe that as an engineer It's my job to build and release secure software that can impact human lives .
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-
-	  <div data-date="March 2024 – Present">
-                <h3>Cloud2Go</h3>
-                <h4>Machine Learning Engineer</h4>
-                <p>
-                    Constructed RAG applications using LLMs to answer user questions through a Chatbot interface. Developed a Machine Learning project that 
-		    predicts future sales for each company's product, built monitoring and CI/CD environment on Databricks. Built application that leverages 
-		    AI Agents to generate agricultural equipment maintenance reports based on alerts and metrics.
-                </p>
-            </div>
-		
-	   <div data-date="August 2023 – February 2024">
-                <h3>Scopic Software</h3>
-                <h4>Machine Learning Engineer</h4>
-                <p>
-                    Operating with Large Language Models (LLMs) such as GPT-4, Gemini, and Claude. Created a software defect classifier and deployed to an 
-		    AWS Lightsail using FastAPI and Docker.
-                </p>
-            </div>
-		
-            <div data-date="April 2022 – June 2023">
-                <h3>Dasa</h3>
-                <h4>Data Scientist</h4>
-                <p>
-                    I specialize in creating Spark pipelines to efficiently process extensive databases and build models for identifying high-need, high-cost patients. 
-		    Additionally, I excel in developing NLP models, including regex-based approaches and generative transformer models, to accurately interpret 
-		    medical reports and infer patient conditions.
-                </p>
-            </div>
-
-            <div data-date="November 2020 – April 2022">
-                <h3>AEVO</h3>
-                <h4>Data Scientist</h4>
-                <p>
-                    I specialize in developing advanced NLP algorithms to enhance sentence similarity and unlock new functionalities within our company's SAAS platform. 
-		    To achieve accurate and efficient inference, I leverage the power of transformers architecture and utilize pre-trained models. 
-		    For continuous integration and deployment (CI/CD), I employ Fast API in conjunction with Docker.
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>Federal University of Espirito Santo</h3>
-            <span class="education-date">Jan 2017 - Dec 2022</span>
-            <h4>Bachelor of Science in Industrial Engineering</h4>
-            <p>
-                During my undergraduate studies in engineering, I undertook an extensive research project focused on the classification of skin cancer. The research paper, titled "Deep and Machine Learning Approaches to Skin Cancer Classification Using NIR Spectrum Data of Skin Lesions," explored the application of advanced algorithms to analyze Near-Infrared (NIR) spectrum data collected from skin lesions.
-            </p>
-        </div>
-        <!-- End .education-block -->
-
-    </div>
-    <!-- End #education -->
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/map_waterpump.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Data Mining the Water Table</h3>
-                        <p>
-                            In a Machine Learning challenge hosted by DrivenData, I ranked 903 out of 13,000 competitors by developing a multi-class classification model that predicted the functionality 
-				of water pumps with an accuracy of 82.15%. I performed exploratory data analysis, engineered features, and experimented with different models, ultimately 
-				finding that CatBoost yielded the best accuracy. I then created a deployable application using Plotly, Streamlit, and Streamlit Cloud to visualize and 
-				identify water pump categories on a map of Tanzania.
-                        </p>
-                        <a href="https://flavioloss.github.io/Flavio_Portfolio/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/spectrum_binary.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Machine Learning Approaches to Skin cancer Diagnosis Using NIR Spectroscopy Data of skin Lesions</h3>
-                        <p>
-                            A scientific research project was conducted in partnership between UFES and PAD to collect and classify skin cancer lesion spectra. The project involved data collection, 
-				exploratory data analysis, data augmentation, feature engineering, and modeling using various algorithms. The LightGBM model achieved the highest performance with an 
-				85% balanced accuracy in classifying cutaneous cancer lesions.
-                        </p>
-                        <a href="https://flavioloss.github.io/Flavio_Portfolio/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-		<div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/transformer.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Transformer Machine Translation from scratch using PyTorch</h3>
-                        <p>
-                            The Transformer architecture was presented in the 2017 paper “Attention is All You Need” and up to this day has been revolutionizing how we can leverage AI 
-				to solve real problems in NLP with an extraordinary performance, such as machine translation. I have built an encoder-decoder architecture to train a 
-				language translator from english to portuguese, using the PyTorch framework for building the neural network. 
-                        </p>
-                        <a href="https://flavioloss.github.io/transformers-from-scratch/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-		<div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/wwhite_van_gogh.jpeg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Fine-tuning a Text to Image Model on Custom Dataset</h3>
-                        <p>
-                            This project showcase an implementation of the paper "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation", 
-				using an image dataset of the character Walter White from Breaking Bad to finetune the Stable Diffusion model.
-                        </p>
-                        <a href="https://flavioloss.github.io/stable-diffusion-dreambooth/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-            </div>
-        </div>
-    </div>
-    <!-- End #projects -->
-
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <ul>
-	    <li>Python</li>
-            <li>Machine Learning</li>
-            <li>Deep Learning</li>
-            <li>SQL</li>
-            <li>NLP</li>
-            <li>Transformers</li>
-            <li>Prompt Engineering</li>
-	    <li>DAta Analysis</li>
-	    <li>Statistics</li>
-            <li>PySpark</li>
-            <li>Cloud</li>
-            <li>Docker</li>
-            <li>FastAPI</li>
-        </ul>
-    </div>
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/flavioploss@hotmail.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
-        </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2023</span> FLAVIO LOSS
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/flavioloss" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://stackoverflow.com/" target="_blank"><i class="fa fa-stack-overflow" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/flavio-loss-b398a5181/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.kaggle.com/flavioloss" target="_blank"><i class="fa fa-kaggle" aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+    <section class="closing" id="contact"><p class="eyebrow">Have a thoughtful problem to solve?</p><h2>Let’s make something<br><em>useful together.</em></h2><a href="mailto:flavioploss@hotmail.com" class="contact-link">flavioploss@hotmail.com ↗</a><div class="closing-foot"><span>FLAVIO PEREIRA LOSS</span><span>ML · DATA · PRODUCT</span><span>© <span id="year">2026</span></span></div></section>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
