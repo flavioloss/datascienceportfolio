@@ -33,7 +33,7 @@ header a:hover{background:#343e49;color:#8bbded}
 #lead-content{width:min(620px,90%)}
 #lead-content h1{font-size:3.5em;text-transform:none;letter-spacing:.01em;line-height:1.1;margin:12px 0 4px}
 #lead-content h2{margin-bottom:10px}
-.lead-profile-photo{width:132px;height:132px;margin:0 auto 12px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:rgba(235,240,245,.18);display:flex;align-items:center;justify-content:center;color:#e8edf2;font-size:14px}
+.lead-profile-photo{width:132px;height:132px;margin:0 auto 12px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:rgba(235,240,245,.18);display:block;object-fit:cover;object-position:center;color:#e8edf2;font-size:14px}
 .lead-summary{max-width:490px;margin:10px auto;color:#e3eaf1;line-height:1.5}
 .lead-contact{margin:8px auto 18px;color:#d8e6f1;font-size:14px}
 .lead-contact a{display:inline;color:#fff;padding:0}.lead-contact span{padding:0 8px;color:#a8c4dc}
@@ -101,3 +101,15 @@ header a:hover{background:#2a4051;color:#68c8e5}
 .carousel-arrow:hover,.carousel-arrow:focus{background:#294353;outline-color:#75d3e9}
 .carousel-dot{background:#526b79}
 .carousel-dot[aria-current="true"]{background:#b9e7f2}
+.vtimeline-content{background:#223442;border:1px solid #354958;color:#dce7ee}
+.vtimeline-content h3{color:#e5eef3}
+.vtimeline-content h4{color:#b6c9d4}
+.vtimeline-content p{color:#c2d0d9}
+.vtimeline-date{color:#b9cad4}
+.vtimeline-icon{background:#1688b5}
+#skills .skills-grid{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left}
+#skills .skill-category{padding:17px 18px;background:#223442;border:1px solid #354958}
+#skills .skill-category h3{margin:0 0 12px;color:#dbe8ee;font-size:1.05em;font-weight:500}
+#skills .skill-category ul{max-width:none;margin:0;text-align:left}
+#skills .skill-category li{font-size:1em;margin:4px;padding:5px 9px;background:#2b4151;color:#deebf1}
+@media only screen and (max-width: 600px){#skills .skills-grid{grid-template-columns:1fr;gap:12px}}
