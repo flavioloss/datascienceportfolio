@@ -48,9 +48,15 @@
 
     <div id="lead">
         <div id="lead-content">
+            <div class="lead-profile-photo" aria-label="Profile photo placeholder">Photo</div>
             <h1>Flavio Loss</h1>
             <h2>Machine Learning Engineer</h2>
-            <a href="images/FlavioLossCV.pdf" class="btn-rounded-white">Download Resume</a>
+            <p class="lead-summary">Specializing in language models and NLP, building safe and useful machine learning applications.</p>
+            <p class="lead-contact"><a href="mailto:flavioploss@hotmail.com">flavioploss@hotmail.com</a> <span>·</span> Vitória, ES, Brazil</p>
+            <div class="lead-actions">
+                <a href="images/FlavioLossCV.pdf" class="btn-rounded-white">Download Resume</a>
+                <a href="https://www.linkedin.com/in/flavio-loss-b398a5181/" class="btn-rounded-white" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
         </div>
         <!-- End #lead-content -->
 
@@ -70,7 +76,6 @@
             <div class="row">
                 <div class="col-md-4">
                     <h2 class="heading">About Me</h2>
-                    <div class="profile-placeholder" aria-label="Photo placeholder">Photo</div>
                 </div>
                 <div class="col-md-8">
                     <p>
@@ -153,96 +158,38 @@
 
     <div id="projects" class="background-alt">
         <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image project-placeholder">Ask Collage image</div>
-                    <div class="project-info">
-                        <h3>Ask Collage</h3>
-                        <p>A cultural strategy agent combining research retrieval and quantitative analysis to answer client questions with citations and related content.</p>
-                        <a href="projects/ask-collage.html">View Project</a>
-                    </div>
+        <div class="project-carousel" aria-roledescription="carousel" aria-label="Portfolio projects">
+            <button class="carousel-arrow carousel-previous" type="button" aria-label="Previous project"><i class="fa fa-arrow-left" aria-hidden="true"></i></button>
+            <div class="carousel-window">
+                <div class="carousel-track">
+                    <article class="carousel-slide" aria-label="1 of 6: Ask Collage">
+                        <a class="slide-image" href="https://aijourn.com/beyond-the-what-why-ai-must-go-deeper-to-unlock-culturally-grounded-consumer-insights/" target="_blank" rel="noreferrer"><img src="images/aijournal-ask-collage.png" alt="The AI Journal article about culturally grounded consumer insights"></a>
+                        <div class="slide-info"><h3>Ask Collage</h3><p>An agentic workflow for research synthesis and quantitative analysis, helping clients explore cultural strategy questions with cited answers.</p><a class="case-link" href="projects/ask-collage.html">Read the case study →</a><div class="slide-links"><a href="https://www.globenewswire.com/news-release/2025/10/28/3175486/0/en/Introducing-Ask-Collage-the-Next-Level-of-AI-Powered-Cultural-Intelligence.html" target="_blank" rel="noreferrer">Ask Collage announcement</a><a href="https://www.collagegroup.com/brief-builder" target="_blank" rel="noreferrer">Brief Builder</a></div></div>
+                    </article>
+                    <article class="carousel-slide" aria-label="2 of 6: Invest-AI">
+                        <a class="slide-image slide-placeholder" href="projects/invest-ai.html" aria-label="Invest-AI project image placeholder">Invest-AI image</a>
+                        <div class="slide-info"><h3>Invest-AI</h3><p>An investment analysis platform with a flexible PostgreSQL model for assets, portfolios and allocation targets.</p><a class="case-link" href="projects/invest-ai.html">Read the case study →</a><div class="slide-links"><a href="https://github.com/flavioloss/invest-ai" target="_blank" rel="noreferrer">Project repository</a></div></div>
+                    </article>
+                    <article class="carousel-slide" aria-label="3 of 6: Data Mining the Water Table">
+                        <a class="slide-image" href="https://flavioloss.github.io/Flavio_Portfolio/"><img src="images/map_waterpump.jpg" alt="Water pump map project"></a>
+                        <div class="slide-info"><h3>Data Mining the Water Table</h3><p>CatBoost classification of water pump functionality, with an 82.15% accuracy and an interactive map of Tanzania.</p><a class="case-link" href="https://flavioloss.github.io/Flavio_Portfolio/">View Project →</a></div>
+                    </article>
+                    <article class="carousel-slide" aria-label="4 of 6: Skin cancer diagnosis using NIR spectroscopy">
+                        <a class="slide-image" href="https://flavioloss.github.io/Flavio_Portfolio/"><img src="images/spectrum_binary.jpg" alt="NIR spectroscopy skin lesion classification project"></a>
+                        <div class="slide-info"><h3>Skin Cancer Diagnosis Using NIR Spectroscopy</h3><p>Skin lesion classification using NIR spectra, feature engineering and LightGBM, reaching 85% balanced accuracy.</p><a class="case-link" href="https://flavioloss.github.io/Flavio_Portfolio/">View Project →</a></div>
+                    </article>
+                    <article class="carousel-slide" aria-label="5 of 6: Transformer machine translation">
+                        <a class="slide-image" href="https://flavioloss.github.io/transformers-from-scratch/"><img src="images/transformer.png" alt="Transformer machine translation project"></a>
+                        <div class="slide-info"><h3>Transformer Machine Translation</h3><p>An encoder-decoder Transformer built with PyTorch to translate English to Portuguese.</p><a class="case-link" href="https://flavioloss.github.io/transformers-from-scratch/">View Project →</a></div>
+                    </article>
+                    <article class="carousel-slide" aria-label="6 of 6: Fine-tuning a text-to-image model">
+                        <a class="slide-image" href="https://flavioloss.github.io/stable-diffusion-dreambooth/"><img src="images/wwhite_van_gogh.jpeg" alt="Fine-tuned Stable Diffusion portrait in a Van Gogh-inspired style"></a>
+                        <div class="slide-info"><h3>Fine-tuning a Text-to-Image Model</h3><p>DreamBooth fine-tuning of Stable Diffusion on a custom image dataset.</p><a class="case-link" href="https://flavioloss.github.io/stable-diffusion-dreambooth/">View Project →</a></div>
+                    </article>
                 </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image project-placeholder">Invest-AI image</div>
-                    <div class="project-info">
-                        <h3>Invest-AI</h3>
-                        <p>An investment analysis platform with a flexible PostgreSQL data model for assets, portfolios and allocation targets.</p>
-                        <a href="projects/invest-ai.html">View Project</a>
-                    </div>
-                </div>
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/map_waterpump.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Data Mining the Water Table</h3>
-                        <p>
-                            In a Machine Learning challenge hosted by DrivenData, I ranked 903 out of 13,000 competitors by developing a multi-class classification model that predicted the functionality
-				of water pumps with an accuracy of 82.15%. I performed exploratory data analysis, engineered features, and experimented with different models, ultimately
-				finding that CatBoost yielded the best accuracy. I then created a deployable application using Plotly, Streamlit, and Streamlit Cloud to visualize and
-				identify water pump categories on a map of Tanzania.
-                        </p>
-                        <a href="https://flavioloss.github.io/Flavio_Portfolio/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/spectrum_binary.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Machine Learning Approaches to Skin cancer Diagnosis Using NIR Spectroscopy Data of skin Lesions</h3>
-                        <p>
-                            A scientific research project was conducted in partnership between UFES and PAD to collect and classify skin cancer lesion spectra. The project involved data collection,
-				exploratory data analysis, data augmentation, feature engineering, and modeling using various algorithms. The LightGBM model achieved the highest performance with an
-				85% balanced accuracy in classifying cutaneous cancer lesions.
-                        </p>
-                        <a href="https://flavioloss.github.io/Flavio_Portfolio/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-		<div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/transformer.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Transformer Machine Translation from scratch using PyTorch</h3>
-                        <p>
-                            The Transformer architecture was presented in the 2017 paper “Attention is All You Need” and up to this day has been revolutionizing how we can leverage AI
-				to solve real problems in NLP with an extraordinary performance, such as machine translation. I have built an encoder-decoder architecture to train a
-				language translator from english to portuguese, using the PyTorch framework for building the neural network.
-                        </p>
-                        <a href="https://flavioloss.github.io/transformers-from-scratch/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-		<div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/wwhite_van_gogh.jpeg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Fine-tuning a Text to Image Model on Custom Dataset</h3>
-                        <p>
-                            This project showcase an implementation of the paper "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
-				using an image dataset of the character Walter White from Breaking Bad to finetune the Stable Diffusion model.
-                        </p>
-                        <a href="https://flavioloss.github.io/stable-diffusion-dreambooth/">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
             </div>
+            <button class="carousel-arrow carousel-next" type="button" aria-label="Next project"><i class="fa fa-arrow-right" aria-hidden="true"></i></button>
+            <div class="carousel-dots" role="group" aria-label="Choose a project"></div>
         </div>
     </div>
     <!-- End #projects -->
@@ -317,6 +264,7 @@
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
     <script src="js/scripts.min.js"></script>
+    <script src="js/project-carousel.js"></script>
 </body>
 
 </html>
